@@ -1,0 +1,408 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C11E8F05771F3D4295E9587 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57CAB664C9BB98E22EBF3BB7 /* Color+Hex.swift */; };
+		2AF13897EC60CC556BE5A728 /* CalculatorKeyboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 789228CE732975FB47D564E8 /* CalculatorKeyboard.swift */; };
+		2BE22B55214F2DBD76D3328F /* TrendViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39A67055D81067B94F066867 /* TrendViewModel.swift */; };
+		3F4A6264830008D4C2D12D95 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E5F4D48BCCDB0D4C40D6EF4 /* HomeView.swift */; };
+		52C0CF34F62B0ED44D5DFFEF /* ChiHeWanLeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 068D95FAB51E78338E45CBF4 /* ChiHeWanLeApp.swift */; };
+		54D3E65E483396DD4EA08FAA /* MainContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041FF07EE484A83FF3F89971 /* MainContainerView.swift */; };
+		5506D6173DB2B99FB3759D8E /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51A613D5E29681ADD0033E7B /* Transaction.swift */; };
+		65284E66EE7E64C56216F342 /* ToastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2D38E251EF827264AAEC6C2 /* ToastView.swift */; };
+		8404658DE19172B4BD2265CE /* TransactionType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F04314BF36A68D3F66FF233 /* TransactionType.swift */; };
+		86F5B8A6CF6CEC584934CAB1 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B014B80064559E145B0A5DB /* SettingsView.swift */; };
+		B002CF94B7BBBD0E7B3F6F85 /* TransactionDraftManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4FA6FE38F071A7BC34B0503 /* TransactionDraftManager.swift */; };
+		B064BCEA0450DF63A224660A /* AddTransactionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9FC1546FB1549B001201D62 /* AddTransactionSheet.swift */; };
+		D190AB2231D1668C348E8054 /* RecentTransactionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3946749D1EF76A4BBDAE56AB /* RecentTransactionsView.swift */; };
+		DAD6A6A5283A11D9ECD25A00 /* TrendView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFC3323EF1DCF350AC0BF27 /* TrendView.swift */; };
+		DD04D444FCC242FD314DA27F /* MockDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 913932232F49782356562995 /* MockDataService.swift */; };
+		EA3D74D79C4B6A6EB4477D88 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46BC349B114F6CA6A1D4DE62 /* HomeViewModel.swift */; };
+		FEDCA1318DECA478ABA9E825 /* Tag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05C9C591A3BCDFBEF542C5E4 /* Tag.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		041FF07EE484A83FF3F89971 /* MainContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainContainerView.swift; sourceTree = "<group>"; };
+		05C9C591A3BCDFBEF542C5E4 /* Tag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tag.swift; sourceTree = "<group>"; };
+		068D95FAB51E78338E45CBF4 /* ChiHeWanLeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChiHeWanLeApp.swift; sourceTree = "<group>"; };
+		3946749D1EF76A4BBDAE56AB /* RecentTransactionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentTransactionsView.swift; sourceTree = "<group>"; };
+		39A67055D81067B94F066867 /* TrendViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendViewModel.swift; sourceTree = "<group>"; };
+		3BFC3323EF1DCF350AC0BF27 /* TrendView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendView.swift; sourceTree = "<group>"; };
+		3E5F4D48BCCDB0D4C40D6EF4 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		46BC349B114F6CA6A1D4DE62 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		51A613D5E29681ADD0033E7B /* Transaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
+		57CAB664C9BB98E22EBF3BB7 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		789228CE732975FB47D564E8 /* CalculatorKeyboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorKeyboard.swift; sourceTree = "<group>"; };
+		7B014B80064559E145B0A5DB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		7F04314BF36A68D3F66FF233 /* TransactionType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionType.swift; sourceTree = "<group>"; };
+		913932232F49782356562995 /* MockDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockDataService.swift; sourceTree = "<group>"; };
+		94A82C752D2F68139422F9A4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A4FA6FE38F071A7BC34B0503 /* TransactionDraftManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionDraftManager.swift; sourceTree = "<group>"; };
+		B2D38E251EF827264AAEC6C2 /* ToastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastView.swift; sourceTree = "<group>"; };
+		D5D6A1D600604819FA2E8ECB /* ChiHeWanLe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChiHeWanLe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D9FC1546FB1549B001201D62 /* AddTransactionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTransactionSheet.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		182560D002128C5EA08C84D3 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				57CAB664C9BB98E22EBF3BB7 /* Color+Hex.swift */,
+				B2D38E251EF827264AAEC6C2 /* ToastView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		200A30C14934ECCA18E5E86A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				913932232F49782356562995 /* MockDataService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		3637785E0DD8E3D7DBC8FF67 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				05C9C591A3BCDFBEF542C5E4 /* Tag.swift */,
+				51A613D5E29681ADD0033E7B /* Transaction.swift */,
+				7F04314BF36A68D3F66FF233 /* TransactionType.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5CCC8493B1CEE274CC436EC3 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				3946749D1EF76A4BBDAE56AB /* RecentTransactionsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		72827753746952858E2E8D4F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D5D6A1D600604819FA2E8ECB /* ChiHeWanLe.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7FF8E264E236318FE573F681 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3E5F4D48BCCDB0D4C40D6EF4 /* HomeView.swift */,
+				7B014B80064559E145B0A5DB /* SettingsView.swift */,
+				3BFC3323EF1DCF350AC0BF27 /* TrendView.swift */,
+				94183ED013C1C6D0237D03C3 /* Home */,
+				5CCC8493B1CEE274CC436EC3 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		94183ED013C1C6D0237D03C3 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				D9FC1546FB1549B001201D62 /* AddTransactionSheet.swift */,
+				789228CE732975FB47D564E8 /* CalculatorKeyboard.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		A41F34AA2353AFF7F60EA20B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				46BC349B114F6CA6A1D4DE62 /* HomeViewModel.swift */,
+				A4FA6FE38F071A7BC34B0503 /* TransactionDraftManager.swift */,
+				39A67055D81067B94F066867 /* TrendViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		B6BB82F71A9D8E9CF463985E /* ChiHeWanLe */ = {
+			isa = PBXGroup;
+			children = (
+				94A82C752D2F68139422F9A4 /* Info.plist */,
+				BCC7534EA70C1A29C7C392B0 /* App */,
+				182560D002128C5EA08C84D3 /* Components */,
+				3637785E0DD8E3D7DBC8FF67 /* Models */,
+				200A30C14934ECCA18E5E86A /* Services */,
+				A41F34AA2353AFF7F60EA20B /* ViewModels */,
+				7FF8E264E236318FE573F681 /* Views */,
+			);
+			path = ChiHeWanLe;
+			sourceTree = "<group>";
+		};
+		BCC7534EA70C1A29C7C392B0 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				068D95FAB51E78338E45CBF4 /* ChiHeWanLeApp.swift */,
+				041FF07EE484A83FF3F89971 /* MainContainerView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CA95D67903FB0F02B69D749B = {
+			isa = PBXGroup;
+			children = (
+				B6BB82F71A9D8E9CF463985E /* ChiHeWanLe */,
+				72827753746952858E2E8D4F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2332A5FDD3AB231D37903BB0 /* ChiHeWanLe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46960E64C33449E7E71D6883 /* Build configuration list for PBXNativeTarget "ChiHeWanLe" */;
+			buildPhases = (
+				C9DFC931478C9A8712CD66B0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChiHeWanLe;
+			packageProductDependencies = (
+			);
+			productName = ChiHeWanLe;
+			productReference = D5D6A1D600604819FA2E8ECB /* ChiHeWanLe.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		38A2465BF9E38C573183907E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 7F366593E9E32367A6F57FF2 /* Build configuration list for PBXProject "ChiHeWanLe" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CA95D67903FB0F02B69D749B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 54;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2332A5FDD3AB231D37903BB0 /* ChiHeWanLe */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C9DFC931478C9A8712CD66B0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B064BCEA0450DF63A224660A /* AddTransactionSheet.swift in Sources */,
+				2AF13897EC60CC556BE5A728 /* CalculatorKeyboard.swift in Sources */,
+				52C0CF34F62B0ED44D5DFFEF /* ChiHeWanLeApp.swift in Sources */,
+				0C11E8F05771F3D4295E9587 /* Color+Hex.swift in Sources */,
+				3F4A6264830008D4C2D12D95 /* HomeView.swift in Sources */,
+				EA3D74D79C4B6A6EB4477D88 /* HomeViewModel.swift in Sources */,
+				54D3E65E483396DD4EA08FAA /* MainContainerView.swift in Sources */,
+				DD04D444FCC242FD314DA27F /* MockDataService.swift in Sources */,
+				D190AB2231D1668C348E8054 /* RecentTransactionsView.swift in Sources */,
+				86F5B8A6CF6CEC584934CAB1 /* SettingsView.swift in Sources */,
+				FEDCA1318DECA478ABA9E825 /* Tag.swift in Sources */,
+				65284E66EE7E64C56216F342 /* ToastView.swift in Sources */,
+				5506D6173DB2B99FB3759D8E /* Transaction.swift in Sources */,
+				B002CF94B7BBBD0E7B3F6F85 /* TransactionDraftManager.swift in Sources */,
+				8404658DE19172B4BD2265CE /* TransactionType.swift in Sources */,
+				DAD6A6A5283A11D9ECD25A00 /* TrendView.swift in Sources */,
+				2BE22B55214F2DBD76D3328F /* TrendViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A265BD19401A920C73DE8DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1C2D0D82A7C48CDC86F01E32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = ChiHeWanLe/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.keqiye.ChiHeWanLe;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		58FE1C1738B4B5CACB79487C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7DA251A5953A91ABD10D2A94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = ChiHeWanLe/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.keqiye.ChiHeWanLe;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		46960E64C33449E7E71D6883 /* Build configuration list for PBXNativeTarget "ChiHeWanLe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C2D0D82A7C48CDC86F01E32 /* Debug */,
+				7DA251A5953A91ABD10D2A94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7F366593E9E32367A6F57FF2 /* Build configuration list for PBXProject "ChiHeWanLe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A265BD19401A920C73DE8DB /* Debug */,
+				58FE1C1738B4B5CACB79487C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 38A2465BF9E38C573183907E /* Project object */;
+}

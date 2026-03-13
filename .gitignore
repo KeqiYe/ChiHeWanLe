@@ -1,0 +1,30 @@
+# Xcode
+.DS_Store
+build/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.moved-aside
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+Package.resolved
+
+# CocoaPods
+Pods/
+
+# CocoaPods (if used)
+# *.podspec
+
+# Xcode Gene
+# *.xcodeproj
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+Thumbs.db

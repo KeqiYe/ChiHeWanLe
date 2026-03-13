@@ -1,0 +1,19 @@
+name: ChiHeWanLe
+options:
+  bundleIdPrefix: com.keqiye
+targets:
+  ChiHeWanLe:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources: [ChiHeWanLe]
+    info:
+      path: ChiHeWanLe/Info.plist
+      properties:
+        CFBundleName: 吃喝玩乐
+        CFBundleDisplayName: 吃喝玩乐
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        LSMinimumSystemVersion: "14.0"
+        NSHumanReadableCopyright: "MIT License"
+        LSApplicationCategoryType: "public.app-category.finance"
