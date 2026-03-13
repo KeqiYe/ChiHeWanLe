@@ -62,7 +62,7 @@ class TransactionDraftManager {
         draftTask?.cancel()
         draftTask = nil
         
-        let removedAmount = pendingTransactions.reduce(0) { $0 + $1.amount }
+        _ = pendingTransactions.reduce(0) { $0 + $1.amount }
         pendingTransactions.removeAll()
         pendingContext = nil
         
